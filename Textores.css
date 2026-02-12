@@ -1,0 +1,43 @@
+body {
+ background-color: rgb(255, 251, 199);
+}
+h1 {
+ color: coral;
+}
+p { font-family: 'Papyrus';}
+h6 {
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+nav a{
+    text-shadow: 1vw 1vw 0.5vw crimson;
+    text-decoration: none;
+    color:tomato;
+    padding: 4vw 6vw;
+}
+a:hover {
+ color: darkorange;
+}
+nav ul {
+    font-size: 4vw;
+    list-style: none;
+    padding: 1vw red;
+    margin: 0;
+    display: flex;
+    gap: 3vw;
+    justify-content: center;
+}
+ul {
+  list-style-type: none;
+  margin: 5vw;
+  padding: 5vw;
+  overflow: hidden;
+  background-color: #1c773a;
+}
+img {
+    display: flex;
+    justify-content: left;
+}
+header {
+
+    display: flex;
+}
